@@ -53,3 +53,4 @@ T8 整數模型全域分類：本原速度除 $(1,2,3,4,5,6,7)$、$(1,2,3,4,5,7,
 |---|---|---|---|---|
 | T8 全域 | 結案稿、質數表與重跑程式 | `PT008-T8-global-CLOSED.zip` | 10,728 | `d972f810a5db1c98182cfe4bfadd80b533de57ce57f2c311b453fe220330805b` |
 | K=5 | 獨立覆核後修訂稿與重跑程式 | `PT008-TF-R003a-K5G-rev.zip` | 9,147 | `903acb0c2a82b687e964d377caf466fa2f6335710dc5634151747237adb570c0` |
+| T8 覆核 | Kimi 獨立覆核報告（原件逐位元組，檔名改為 ASCII） | `PT008-T8-Kimi-independent-review.md` | 12,226 | `9c954fd58720ba0730a3c0fe6a6da7b1cc870faaeb4f248b81e9a49eb5683cd6` |
